@@ -1,0 +1,178 @@
+/* ===== Kinopoisk-style TV Cards ===== */
+.tv-channels-grid {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.kp-tv-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.kp-tv-card:hover {
+  border-color: rgba(124, 58, 237, 0.3);
+}
+
+.kp-tv-now {
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+}
+
+.kp-tv-main {
+  display: flex;
+  gap: 14px;
+  padding: 14px 16px;
+  align-items: center;
+}
+
+.kp-tv-logo-wrap {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.kp-tv-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 3px;
+}
+
+.kp-tv-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.kp-tv-name {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.kp-tv-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kp-tv-schedule {
+  padding: 0 16px 8px;
+}
+
+.kp-tv-schedule-row {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  padding: 5px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.kp-tv-schedule-row:last-child {
+  border-bottom: none;
+}
+
+.kp-tv-link {
+  display: block;
+  padding: 10px 16px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  border-top: 1px solid var(--border-subtle);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.kp-tv-link:hover {
+  background: rgba(124, 58, 237, 0.06);
+}
+
+/* ===== Sport Card (green accent) ===== */
+.kp-sport-card {
+  background: #0d1a12;
+  border: 1px solid rgba(34, 197, 94, 0.15);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.kp-sport-card:hover {
+  border-color: rgba(34, 197, 94, 0.35);
+}
+
+.kp-sport-live {
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  background: #16a34a;
+}
+
+.kp-sport-main {
+  display: flex;
+  gap: 14px;
+  padding: 14px 16px;
+  align-items: center;
+}
+
+.kp-sport-card .kp-tv-logo-wrap {
+  background: rgba(34, 197, 94, 0.08);
+  border-color: rgba(34, 197, 94, 0.15);
+}
+
+.kp-sport-card .kp-tv-name {
+  color: #fff;
+}
+
+.kp-sport-card .kp-tv-desc {
+  color: rgba(255,255,255,0.45);
+}
+
+.kp-sport-events {
+  padding: 0 16px 8px;
+}
+
+.kp-sport-event {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.55);
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(34, 197, 94, 0.1);
+}
+
+.kp-sport-event:last-child {
+  border-bottom: none;
+}
+
+.kp-sport-link {
+  color: #22c55e;
+  border-top-color: rgba(34, 197, 94, 0.15);
+}
+
+.kp-sport-link:hover {
+  background: rgba(34, 197, 94, 0.06);
+}
+
+@media (max-width: 768px) {
+  .tv-channels-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
