@@ -976,7 +976,7 @@ export default function App() {
             <button className="sidebar-toggle-btn" onClick={() => setSidebarOpen(!sidebarOpen)} title="Menu">
               <FaBars />
             </button>
-            <div className="logo"><FaFilm /> CineVault</div>
+            <div className="logo"><FaFilm color='#7c3aed' /> CineVault</div>
             <div className="search-wrapper">
               <span className="search-icon"><FaMagnifyingGlass /></span>
               <input
